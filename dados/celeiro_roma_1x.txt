@@ -1,0 +1,8 @@
+arquivo celeiro_roma_1x.png
+mascara celeiro_roma_1x_m.png
+anim fundacao 1 1 0 52 37
+fr 0 0 104 63 0 0
+anim obra 1 1 0 52 49
+fr 0 64 106 87 0 0
+anim pronta 1 1 0 38 62
+fr 0 152 92 82 0 0

@@ -1,0 +1,13 @@
+# Brisa Impérios — cenário 3: corrida para a Era II (formato em src/cenario.h)
+ordem 3
+nome Corrida para a Era II
+nome.en Race to Age II
+objetivo Comece com quase nada e chegue à Era II em até 10 minutos. Coloque as aldeãs para trabalhar e treine mais delas no centro.
+objetivo.en Start with almost nothing and reach Age II within 10 minutes. Put the villagers to work and train more of them at the town centre.
+tipo era
+prazo 600
+civ 0
+nivel 0
+ia 1
+semente 1312
+recursos 100 120 0 0

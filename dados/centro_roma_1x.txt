@@ -1,0 +1,8 @@
+arquivo centro_roma_1x.png
+mascara centro_roma_1x_m.png
+anim fundacao 1 1 0 78 54
+fr 0 0 155 107 0 0
+anim obra 1 1 0 112 111
+fr 0 108 229 170 0 0
+anim pronta 1 1 0 112 124
+fr 0 279 229 183 0 0

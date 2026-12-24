@@ -1,0 +1,14 @@
+arquivo arvores_2x.png
+mascara arvores_2x_m.png
+anim oliveira 1 1 0 44 106
+fr 0 0 101 125 0 0
+anim pinheiro 1 1 0 45 122
+fr 0 126 71 159 0 0
+anim arbusto 1 1 0 34 53
+fr 0 286 68 62 0 0
+# pedra v2 (22/12): monte claro sem veios, ver arte/recursos-icones.py
+anim pedra 1 1 133 68 21
+fr 0 546 133 75 0 0
+# ouro v2 (22/12): veios mais grossos e vivos, ver arte/recursos-icones.py
+anim metal 1 1 0 80 51
+fr 0 456 157 89 0 0

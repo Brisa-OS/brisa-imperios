@@ -1,0 +1,6 @@
+arquivo fazenda_1x.png
+mascara fazenda_1x_m.png
+anim fundacao 1 1 0 78 54
+fr 0 0 155 107 0 0
+anim pronta 1 1 0 96 51
+fr 0 108 195 152 0 0

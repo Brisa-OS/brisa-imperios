@@ -1,0 +1,18 @@
+[
+ {"nome": "aldea_atenas", "actor": "units/athenians/female_citizen.xml", "canvas": [160, 160], "alvo_z": 1.9, "anims": {"idle": 4, "walk": 8}},
+ {"nome": "aldea_atenas_lenha", "actor": "units/athenians/female_citizen.xml", "selecoes": ["gather_tree"], "canvas": [160, 160], "alvo_z": 1.9, "anims": {"gather_tree": 8}},
+ {"nome": "aldea_atenas_ataque", "actor": "units/athenians/female_citizen.xml", "selecoes": ["attack_melee"], "canvas": [160, 160], "alvo_z": 1.9, "anims": {"attack_melee": 6}},
+ {"nome": "hoplita_atenas", "actor": "units/athenians/infantry_spearman_b.xml", "canvas": [224, 224], "alvo_z": 2.6, "anims": {"idle": 4, "walk": 8}},
+ {"nome": "hoplita_atenas_ataque", "actor": "units/athenians/infantry_spearman_b.xml", "selecoes": ["attack_melee"], "canvas": [224, 224], "alvo_z": 2.6, "anims": {"attack_melee": 6}},
+ {"nome": "casa_atenas_fundacao", "actor": "structures/fndn_4x4.xml", "escala": 0.6, "canvas": [480, 400], "direcoes": 1, "alvo_z": 3.0},
+ {"nome": "casa_atenas_obra", "actor": "structures/hellenes/house.xml", "selecoes": ["Hellenes House A"], "escala": 0.6, "canvas": [480, 400], "direcoes": 1, "alvo_z": 3.0, "corte": 0.45, "extras": [{"actor": "structures/fndn_4x4.xml", "selecoes": ["scaffold"]}]},
+ {"nome": "casa_atenas", "actor": "structures/hellenes/house.xml", "selecoes": ["Hellenes House A"], "escala": 0.6, "canvas": [480, 400], "direcoes": 1, "alvo_z": 3.0},
+ {"nome": "arvore_oliveira", "actor": "flora/trees/olive.xml", "escala": 0.6, "canvas": [256, 352], "direcoes": 1, "mascara": false},
+ {"nome": "arvore_pinheiro", "actor": "flora/trees/aleppo_pine.xml", "escala": 0.6, "canvas": [256, 416], "direcoes": 1, "mascara": false},
+ {"nome": "tile_grama", "terreno": "aegean_anatolia/grass_01.png.cached.dds", "canvas": [256, 128]},
+ {"nome": "tile_grama2", "terreno": "aegean_anatolia/grass_dirt_02.png.cached.dds", "canvas": [256, 128]},
+ {"nome": "tile_terra", "terreno": "aegean_anatolia/dirt_01.png.cached.dds", "canvas": [256, 128]},
+ {"nome": "tile_areia", "terreno": "aegean_anatolia/sand_01.png.cached.dds", "canvas": [256, 128]},
+ {"nome": "tile_agua", "terreno": "aegean_anatolia/sand_02_wet.png.cached.dds", "canvas": [256, 128], "agua": true},
+ {"nome": "tile_floresta", "terreno": "aegean_anatolia/forestfloor_01.png.cached.dds", "canvas": [256, 128]}
+]

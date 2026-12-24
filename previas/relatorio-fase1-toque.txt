@@ -1,0 +1,29 @@
+dedo virtual: pronto 800 480
+OK     jogo abriu e publicou o estado em 3.6 s (imperios: renderizador opengles2, 800x480, arte em 2456 ms (40.4 MB de texturas), RSS 15064 kB)
+OK     quadros por segundo no início: 41.0 (meta ≥ 20; desenho/present/itens: 14.4 10.0 99)
+OK     toque na aldeã 325 (144,274) seleciona só ela (sel: 1 325)
+       árvore 314 em (80,54)
+       sel depois: 1 325
+OK     toque na árvore com a aldeã selecionada: ordem de coletar (ordem 2, estado 1, alvo 314)
+OK     arrastar do vazio: caixa selecionou 5 de 5 unidades
+OK     toque duplo: 4 aldeãs selecionadas (na tela: 4)
+OK     botão Casa entra no modo de construir (modo 3)
+OK     tocar no chão funda a casa (madeira 200 → 150)
+OK     3 aldeãs construindo
+OK     dois dedos rolam o mapa (câmera -1552.0,752.0 → -1392.3,832.2)
+OK     rolar não mexe na seleção nem dá ordem (sel 4)
+OK     pinça abrindo: zoom 2× (zoom 2)
+OK     pinça fechando: zoom 1× (zoom 1)
+OK     minimapa leva a câmera (x -1392.3 → 827.2)
+OK     tocar no centro mostra Aldeã; treinar desconta comida (200 → 150)
+OK     segurar 0,7 s no chão abre o menu de ordens
+OK     Parar: hoplita sem ordem (ordem 0)
+OK     botão Menu pausa o jogo
+OK     pausado: a simulação não anda (passo 533 = 533)
+OK     Continuar volta ao jogo
+OK     1 min depois: 61.6 q/s, CPU do jogo 69%, RSS 16452 kB
+OK     RAM do jogo 16452 kB (meta ≤ 120 MB)
+OK     jogo vivo depois de todos os gestos
+OK     sem core do imperios
+== 24 OK, 0 falhas (100.0%)
+fim

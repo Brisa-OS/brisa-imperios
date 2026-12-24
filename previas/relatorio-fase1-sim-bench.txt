@@ -1,0 +1,39 @@
+== Brisa Impérios — teste da simulação (Fase 1)
+OK     mapa simétrico por ponto (bases iguais)
+OK     árvores repartidas: 159 × 159
+OK     lago com 46 ladrilhos de água
+OK     início: 4 aldeãs e 1 centro por jogador
+OK     população inicial 5/10 (5/10)
+OK     6 arbustos de frutas por base (12)
+OK     caminho da base azul até a vermelha (51 passos guardados, fim 52,16)
+OK     invariantes no início 
+OK     aldeã colheu frutas e levou ao centro em 60 s (20,0)
+OK     aldeã cortou lenha e levou ao centro em 60 s (20,0)
+OK     estoque subiu
+OK     achou lugar para casa perto do centro (8,48)
+OK     fundação criada, madeira descontada (170)
+OK     2 aldeãs terminaram a casa em ≤ 90 s
+OK     casa pronta: população máxima 15 (15)
+OK     centro treinou 1 hoplita e 1 aldeã (2 hop, 5 ald)
+OK     hoplita andou até (20,40) e parou (20,40)
+OK     ordem para a água: parou na margem
+OK     hoplitas atravessaram o mapa e mataram a aldeã vermelha (mortes 1)
+OK     invariantes em 3.700 passos de comandos: 0 violações 
+OK     determinismo: duas partidas iguais de 15 min dão o mesmo estado (7740c6a1)
+OK     semente diferente, partida diferente
+OK     invariantes em 15 min de IA × IA: 0 violações 
+       jogador 0: madeira 380 comida 320 coletadas, treinou 9, construiu 2, matou 0, perdeu 17, pop 0/0
+OK     IA 0 coletou ≥ 300 de cada recurso
+OK     IA 0 construiu casa e treinou unidades
+       jogador 1: madeira 1430 comida 760 coletadas, treinou 16, construiu 3, matou 17, perdeu 0, pop 21/25
+OK     IA 1 coletou ≥ 300 de cada recurso
+OK     IA 1 construiu casa e treinou unidades
+OK     IA lançou 6 ataques
+OK     houve combate (17 baixas)
+       tempo: 0.127 ms/passo em média, pior 2.79 ms, 1469 caminhos (72 nós em média), 322 entidades
+OK     simulação cabe no passo: 0.127 ms de 100 ms (meta < 10%)
+OK     pior passo 2.8 ms (< 50 ms, não trava a tela)
+== 31 OK, 0 falhas (100.0%)
+imperios: renderizador opengles2, 800x480, arte em 2547 ms (40.4 MB de texturas), RSS 14984 kB
+bench 60.0 s: 36.2 q/s, pior quadro 79 ms, 22 quadros > 50 ms, RSS máx 16348 kB, CPU 72%, texturas 40.4 MB, arte em 2547 ms, renderizador opengles2 800x480, passo 600, entidades 353
+fim

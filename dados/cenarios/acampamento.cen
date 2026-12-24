@@ -1,0 +1,24 @@
+# Brisa Impérios — cenário 2: destruir o acampamento (formato em src/cenario.h)
+ordem 2
+nome Destrua o acampamento
+nome.en Destroy the camp
+objetivo Um acampamento ateniense ameaça a região. Derrube o quartel deles em até 15 minutos; a torre e os soldados vão defendê-lo.
+objetivo.en An Athenian camp threatens the region. Bring down their barracks within 15 minutes; the tower and the soldiers will defend it.
+tipo destruir
+prazo 900
+civ 1
+nivel 1
+ia 0
+semente 777
+sem_centro 1
+recursos 500 500 200 200
+alvo quartel 1 0 0
+poe torre 1 3 2
+poe infantaria 1 2 3
+poe infantaria 1 3 3
+poe infantaria 1 4 3
+poe escaramucador 1 3 4
+poe escaramucador 1 4 4
+poe infantaria 0 3 3
+poe infantaria 0 4 3
+poe escaramucador 0 3 4

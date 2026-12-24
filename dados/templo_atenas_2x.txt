@@ -1,0 +1,8 @@
+arquivo templo_atenas_2x.png
+mascara templo_atenas_2x_m.png
+anim fundacao 1 1 0 156 108
+fr 0 0 312 214 0 0
+anim obra 1 1 0 156 108
+fr 0 215 312 214 0 0
+anim pronta 1 1 0 130 172
+fr 0 430 260 276 0 0

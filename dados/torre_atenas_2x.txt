@@ -1,0 +1,8 @@
+arquivo torre_atenas_2x.png
+mascara torre_atenas_2x_m.png
+anim fundacao 1 1 0 54 48
+fr 0 0 108 75 0 0
+anim obra 1 1 0 54 48
+fr 0 76 108 153 0 0
+anim pronta 1 1 0 44 174
+fr 0 230 88 279 0 0

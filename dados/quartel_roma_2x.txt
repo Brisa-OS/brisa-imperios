@@ -1,0 +1,8 @@
+arquivo quartel_roma_2x.png
+mascara quartel_roma_2x_m.png
+anim fundacao 1 1 0 156 108
+fr 0 0 312 214 0 0
+anim obra 1 1 0 156 112
+fr 0 215 312 218 0 0
+anim pronta 1 1 0 118 143
+fr 0 434 232 233 0 0

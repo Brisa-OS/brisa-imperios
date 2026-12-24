@@ -1,0 +1,17 @@
+# Brisa Impérios — cenário 1: defender a vila (formato em src/cenario.h)
+ordem 1
+nome Defenda a vila
+nome.en Defend the village
+objetivo Os romanos vão atacar em ondas cada vez maiores. Resista por 10 minutos sem perder o centro da cidade: junte recursos, treine soldados e use a torre.
+objetivo.en The Romans will attack in ever larger waves. Hold out for 10 minutes without losing your town centre: gather resources, train soldiers and use the tower.
+tipo defender
+prazo 600
+civ 0
+nivel 1
+ia 1
+semente 4242
+recursos 400 400 150 100
+onda 120 90 3 1
+poe torre 0 4 4
+poe infantaria 0 2 5
+poe infantaria 0 3 5

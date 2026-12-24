@@ -1,0 +1,1093 @@
+[
+{
+"nome": "aldea_atenas_grao",
+"actor": "units/athenians/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_grain": 8
+},
+"selecoes": [
+"gather_grain"
+]
+},
+{
+"nome": "aldea_atenas_pedra",
+"actor": "units/athenians/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_rock": 8
+},
+"selecoes": [
+"gather_rock"
+]
+},
+{
+"nome": "aldea_atenas_metal",
+"actor": "units/athenians/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_ore": 8
+},
+"selecoes": [
+"gather_ore"
+]
+},
+{
+"nome": "arqueiro_atenas",
+"actor": "units/athenians/infantry_archer_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "arqueiro_atenas_ataque",
+"actor": "units/athenians/infantry_archer_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"attack_ranged": 6
+},
+"selecoes": [
+"attack_ranged"
+]
+},
+{
+"nome": "arqueiro_atenas_morte",
+"actor": "units/athenians/infantry_archer_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"death_infantry",
+"death"
+]
+},
+{
+"nome": "escaramucador_atenas",
+"actor": "units/athenians/infantry_javelinist_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "escaramucador_atenas_ataque",
+"actor": "units/athenians/infantry_javelinist_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"attack_ranged": 6
+},
+"selecoes": [
+"attack_ranged"
+]
+},
+{
+"nome": "escaramucador_atenas_morte",
+"actor": "units/athenians/infantry_javelinist_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"death_infantry",
+"death"
+]
+},
+{
+"nome": "cavaleiro_atenas",
+"actor": "units/athenians/cavalry_javelinist_b_r.xml",
+"canvas": [
+320,
+320
+],
+"alvo_z": 2.6,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "cavaleiro_atenas_ataque",
+"actor": "units/athenians/cavalry_javelinist_b_r.xml",
+"canvas": [
+320,
+320
+],
+"alvo_z": 2.6,
+"anims": {
+"attack_ranged": 6
+},
+"selecoes": [
+"attack_ranged"
+]
+},
+{
+"nome": "cavaleiro_atenas_morte",
+"actor": "units/athenians/cavalry_javelinist_b_r.xml",
+"canvas": [
+320,
+320
+],
+"alvo_z": 2.6,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"death"
+]
+},
+{
+"nome": "ariete_atenas",
+"actor": "structures/athenians/siege_ram.xml",
+"canvas": [
+384,
+384
+],
+"alvo_z": 2.0,
+"anims": {
+"idle": 1,
+"walk": 8
+}
+},
+{
+"nome": "ariete_atenas_ataque",
+"actor": "structures/athenians/siege_ram.xml",
+"canvas": [
+384,
+384
+],
+"alvo_z": 2.0,
+"anims": {
+"attack_melee": 6
+},
+"selecoes": [
+"attack_melee"
+]
+},
+{
+"nome": "armazem_atenas_fundacao",
+"actor": "structures/fndn_4x4.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "armazem_atenas_obra",
+"actor": "structures/hellenes/storehouse.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_4x4.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "armazem_atenas",
+"actor": "structures/hellenes/storehouse.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "celeiro_atenas_fundacao",
+"actor": "structures/fndn_4x4.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "celeiro_atenas_obra",
+"actor": "structures/hellenes/farmstead.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_4x4.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "celeiro_atenas",
+"actor": "structures/hellenes/farmstead.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "quartel_atenas_fundacao",
+"actor": "structures/fndn_6x6.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "quartel_atenas_obra",
+"actor": "structures/athenians/barracks.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_6x6.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "quartel_atenas",
+"actor": "structures/athenians/barracks.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "torre_atenas_fundacao",
+"actor": "structures/fndn_2x2.xml",
+"escala": 0.6,
+"canvas": [
+360,
+640
+],
+"direcoes": 1,
+"alvo_z": 5.0
+},
+{
+"nome": "torre_atenas_obra",
+"actor": "structures/hellenes/scout_tower.xml",
+"escala": 0.6,
+"canvas": [
+360,
+640
+],
+"direcoes": 1,
+"alvo_z": 5.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_2x2.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "torre_atenas",
+"actor": "structures/hellenes/scout_tower.xml",
+"escala": 0.6,
+"canvas": [
+360,
+640
+],
+"direcoes": 1,
+"alvo_z": 5.0
+},
+{
+"nome": "templo_atenas_fundacao",
+"actor": "structures/fndn_6x6.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+1000
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "templo_atenas_obra",
+"actor": "structures/athenians/temple.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+1000
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_6x6.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "templo_atenas",
+"actor": "structures/athenians/temple.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+1000
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "aldea_roma",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "aldea_roma_lenha",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_tree": 8
+},
+"selecoes": [
+"gather_tree"
+]
+},
+{
+"nome": "aldea_roma_ataque",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"attack_melee": 6
+},
+"selecoes": [
+"attack_melee"
+]
+},
+{
+"nome": "aldea_roma_fruta",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_fruit": 8
+},
+"selecoes": [
+"gather_fruit"
+]
+},
+{
+"nome": "aldea_roma_obra",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"build": 8
+},
+"selecoes": [
+"build",
+"female_build"
+]
+},
+{
+"nome": "aldea_roma_morte",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"female_death",
+"death_infantry",
+"death"
+]
+},
+{
+"nome": "aldea_roma_grao",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_grain": 8
+},
+"selecoes": [
+"gather_grain"
+]
+},
+{
+"nome": "aldea_roma_pedra",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_rock": 8
+},
+"selecoes": [
+"gather_rock"
+]
+},
+{
+"nome": "aldea_roma_metal",
+"actor": "units/romans/female_citizen.xml",
+"canvas": [
+160,
+160
+],
+"alvo_z": 1.9,
+"anims": {
+"gather_ore": 8
+},
+"selecoes": [
+"gather_ore"
+]
+},
+{
+"nome": "legionario_roma",
+"actor": "units/romans/infantry_swordsman_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "legionario_roma_ataque",
+"actor": "units/romans/infantry_swordsman_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"attack_melee": 6
+},
+"selecoes": [
+"attack_melee"
+]
+},
+{
+"nome": "legionario_roma_morte",
+"actor": "units/romans/infantry_swordsman_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"death_infantry",
+"death"
+]
+},
+{
+"nome": "triario_roma",
+"actor": "units/romans/infantry_spearman_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "triario_roma_ataque",
+"actor": "units/romans/infantry_spearman_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"attack_melee": 6
+},
+"selecoes": [
+"attack_melee"
+]
+},
+{
+"nome": "triario_roma_morte",
+"actor": "units/romans/infantry_spearman_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"death_infantry",
+"death"
+]
+},
+{
+"nome": "escaramucador_roma",
+"actor": "units/romans/infantry_javelinist_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "escaramucador_roma_ataque",
+"actor": "units/romans/infantry_javelinist_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"attack_ranged": 6
+},
+"selecoes": [
+"attack_ranged"
+]
+},
+{
+"nome": "escaramucador_roma_morte",
+"actor": "units/romans/infantry_javelinist_b.xml",
+"canvas": [
+224,
+224
+],
+"alvo_z": 2.6,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"death_infantry",
+"death"
+]
+},
+{
+"nome": "cavaleiro_roma",
+"actor": "units/romans/cavalry_javelinist_b_r.xml",
+"canvas": [
+320,
+320
+],
+"alvo_z": 2.6,
+"anims": {
+"idle": 4,
+"walk": 8
+}
+},
+{
+"nome": "cavaleiro_roma_ataque",
+"actor": "units/romans/cavalry_javelinist_b_r.xml",
+"canvas": [
+320,
+320
+],
+"alvo_z": 2.6,
+"anims": {
+"attack_ranged": 6
+},
+"selecoes": [
+"attack_ranged"
+]
+},
+{
+"nome": "cavaleiro_roma_morte",
+"actor": "units/romans/cavalry_javelinist_b_r.xml",
+"canvas": [
+320,
+320
+],
+"alvo_z": 2.6,
+"anims": {
+"death": 6
+},
+"selecoes": [
+"death"
+]
+},
+{
+"nome": "ariete_roma",
+"actor": "units/romans/siege_ram.xml",
+"canvas": [
+384,
+384
+],
+"alvo_z": 2.0,
+"anims": {
+"idle": 1,
+"walk": 8
+}
+},
+{
+"nome": "ariete_roma_ataque",
+"actor": "units/romans/siege_ram.xml",
+"canvas": [
+384,
+384
+],
+"alvo_z": 2.0,
+"anims": {
+"attack_melee": 6
+},
+"selecoes": [
+"attack_melee"
+]
+},
+{
+"nome": "centro_roma_fundacao",
+"actor": "structures/fndn_6x6.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "centro_roma_obra",
+"actor": "structures/romans/civic_centre.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_6x6.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "centro_roma",
+"actor": "structures/romans/civic_centre.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "casa_roma_fundacao",
+"actor": "structures/fndn_4x4.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "casa_roma_obra",
+"actor": "structures/romans/house.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_4x4.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "casa_roma",
+"actor": "structures/romans/house.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "armazem_roma_fundacao",
+"actor": "structures/fndn_4x4.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "armazem_roma_obra",
+"actor": "structures/romans/storehouse.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_4x4.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "armazem_roma",
+"actor": "structures/romans/storehouse.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "celeiro_roma_fundacao",
+"actor": "structures/fndn_4x4.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "celeiro_roma_obra",
+"actor": "structures/romans/farmstead.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_4x4.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "celeiro_roma",
+"actor": "structures/romans/farmstead.xml",
+"escala": 0.6,
+"canvas": [
+480,
+400
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "quartel_roma_fundacao",
+"actor": "structures/fndn_6x6.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "quartel_roma_obra",
+"actor": "structures/romans/barracks.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_6x6.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "quartel_roma",
+"actor": "structures/romans/barracks.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "torre_roma_fundacao",
+"actor": "structures/fndn_2x2.xml",
+"escala": 0.6,
+"canvas": [
+360,
+640
+],
+"direcoes": 1,
+"alvo_z": 5.0
+},
+{
+"nome": "torre_roma_obra",
+"actor": "structures/romans/scout_tower.xml",
+"escala": 0.6,
+"canvas": [
+360,
+640
+],
+"direcoes": 1,
+"alvo_z": 5.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_2x2.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "torre_roma",
+"actor": "structures/romans/scout_tower.xml",
+"escala": 0.6,
+"canvas": [
+360,
+640
+],
+"direcoes": 1,
+"alvo_z": 5.0
+},
+{
+"nome": "templo_roma_fundacao",
+"actor": "structures/fndn_6x6.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+1000
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "templo_roma_obra",
+"actor": "structures/romans/temple.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+1000
+],
+"direcoes": 1,
+"alvo_z": 3.0,
+"corte": 0.45,
+"extras": [
+{
+"actor": "structures/fndn_6x6.xml",
+"selecoes": [
+"scaffold"
+]
+}
+]
+},
+{
+"nome": "templo_roma",
+"actor": "structures/romans/temple.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+1000
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "fazenda_fundacao",
+"actor": "structures/fndn_6x6.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "fazenda",
+"actor": "structures/plot_field_medit.xml",
+"escala": 0.6,
+"canvas": [
+1100,
+900
+],
+"direcoes": 1,
+"alvo_z": 3.0
+},
+{
+"nome": "rocha_pedra",
+"actor": "geology/stone_aegean_quarried.xml",
+"escala": 0.6,
+"canvas": [
+320,
+300
+],
+"direcoes": 1,
+"mascara": false
+},
+{
+"nome": "rocha_metal",
+"actor": "geology/metal_aegean_round.xml",
+"escala": 0.6,
+"canvas": [
+320,
+300
+],
+"direcoes": 1,
+"mascara": false
+}
+]

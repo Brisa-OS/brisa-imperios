@@ -1,0 +1,15 @@
+# 20/12 (F3.8, docs/29 §17): Brisa Impérios, estratégia em tempo real feita para o toque (projeto à parte,
+# projetos/brisa-imperios). Aprovada pelo autor e publicada em 21/12 (rodada 15: cenários, toque duplo, SIGTERM).
+# Ícone: centro romano do próprio jogo (arte 0 A.D., CC BY-SA 3.0). Instância única pelo atalho (unico).
+PACOTE="brisa-imperios"
+NOME="Brisa Impérios"
+DESCRICAO="Estratégia em tempo real feita para o toque: colete madeira, comida, pedra e ouro, construa sua cidade, avance de era e conquiste o império rival. Atenienses ou Romanos, computador em 3 níveis, tutorial, cenários, partidas salvas e névoa de guerra. Arte e sons do 0 A.D. (CC BY-SA)."
+NOME_en="Brisa Empires"
+DESCRICAO_en="Real-time strategy made for touch: gather wood, food, stone and gold, build your city, advance in age and conquer the rival empire. Athenians or Romans, 3 AI levels, tutorial, scenarios, saved games and fog of war. Art and sounds from 0 A.D. (CC BY-SA)."
+CATEGORIA="Jogos"
+EXEC="brisa-imperios"
+ICONE="brisa-imperios/icone.png"
+JANELA="brisa-imperios"
+DESENVOLVEDOR="Brisa OS; arte e sons do 0 A.D. (Wildfire Games, CC BY-SA 3.0)"
+SITE="https://github.com/Brisa-OS/brisa-imperios"
+REV="1"

@@ -1,0 +1,22 @@
+#!/bin/sh
+# jogar — atalho do Brisa Impérios (protótipo, fora da imagem e da loja): roda da pasta onde está, sem tocar no sistema.
+#   /root/Jogos/BrisaImperios/jogar   (persistente, nos dados do tablet; o menu ainda não lista: só lê /usr/share/applications)
+#   /tmp/imperios/jogar               (cópia dos testes; some no reboot)
+# Abrir: Terminal → sh /root/Jogos/BrisaImperios/jogar   (ou por SSH: DISPLAY=:0 sh /root/Jogos/BrisaImperios/jogar &)
+# Sair: botão Menu → Sair. Perfil e ranking em ~/.local/share/brisa-imperios.
+D=$(cd "$(dirname "$0")" && pwd)
+export DISPLAY=${DISPLAY:-:0}
+# instância única: se já está aberto, só traz para a frente
+if [ -f /tmp/imperios-jogar.pid ] && [ -d /proc/$(cat /tmp/imperios-jogar.pid) ]; then
+    xdotool search --name "Brisa Impérios" windowactivate 2>/dev/null; exit 0
+fi
+teclado fechar 2>/dev/null
+A=$(gira-tela atual 2>/dev/null)
+[ -n "$A" ] && [ "$A" != normal ] && gira-tela normal
+IMPERIOS_DADOS="$D/dados" "$D/imperios" "$@" > /tmp/imperios-jogo.log 2>&1 3>&- 9>&- &
+echo $! > /tmp/imperios-jogar.pid
+wait $!
+r=$?
+rm -f /tmp/imperios-jogar.pid
+[ -n "$A" ] && [ "$A" != normal ] && gira-tela "$A"
+exit $r

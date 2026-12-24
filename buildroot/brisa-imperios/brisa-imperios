@@ -1,0 +1,13 @@
+#!/bin/sh
+# brisa-imperios — abre o Brisa Impérios (pacote da loja): fecha o teclado, põe a tela em paisagem e devolve a
+# orientação ao sair. A instância única é do atalho da loja (unico 'brisa-imperios' ...).
+# Perfil, ranking e partidas salvas: ~/.local/share/brisa-imperios. Log: /tmp/brisa-imperios.log.
+export DISPLAY=${DISPLAY:-:0}
+export SDL_VIDEO_X11_WMCLASS=brisa-imperios
+teclado fechar 2>/dev/null
+A=$(gira-tela atual 2>/dev/null)
+[ -n "$A" ] && [ "$A" != normal ] && gira-tela normal
+brisa-imperios-jogo "$@" > /tmp/brisa-imperios.log 2>&1
+r=$?
+[ -n "$A" ] && [ "$A" != normal ] && gira-tela "$A"
+exit $r

@@ -1,0 +1,8 @@
+arquivo quartel_atenas_1x.png
+mascara quartel_atenas_1x_m.png
+anim fundacao 1 1 0 78 54
+fr 0 0 155 107 0 0
+anim obra 1 1 0 78 54
+fr 0 108 155 107 0 0
+anim pronta 1 1 0 64 69
+fr 0 216 132 122 0 0

@@ -1,0 +1,129 @@
+OK     aldea_atenas/idle 1x: quadros não vazios
+OK     aldea_atenas/walk 1x: quadros não vazios
+OK     aldea_atenas_lenha/gather_tree 1x: quadros não vazios
+OK     aldea_atenas_ataque/attack_melee 1x: quadros não vazios
+OK     aldea_atenas_fruta/gather_fruit 1x: quadros não vazios
+OK     aldea_atenas_obra/build 1x: quadros não vazios
+OK     aldea_atenas_morte/death 1x: quadros não vazios
+OK     aldea_atenas/idle 2x: quadros não vazios
+OK     aldea_atenas/walk 2x: quadros não vazios
+OK     aldea_atenas_lenha/gather_tree 2x: quadros não vazios
+OK     aldea_atenas_ataque/attack_melee 2x: quadros não vazios
+OK     aldea_atenas_fruta/gather_fruit 2x: quadros não vazios
+OK     aldea_atenas_obra/build 2x: quadros não vazios
+OK     aldea_atenas_morte/death 2x: quadros não vazios
+OK     hoplita_atenas/idle 1x: quadros não vazios
+OK     hoplita_atenas/walk 1x: quadros não vazios
+OK     hoplita_atenas_ataque/attack_melee 1x: quadros não vazios
+OK     hoplita_atenas_morte/death 1x: quadros não vazios
+OK     hoplita_atenas/idle 2x: quadros não vazios
+OK     hoplita_atenas/walk 2x: quadros não vazios
+OK     hoplita_atenas_ataque/attack_melee 2x: quadros não vazios
+OK     hoplita_atenas_morte/death 2x: quadros não vazios
+OK     casa_atenas_fundacao/_estatico 1x: quadros não vazios
+OK     casa_atenas_obra/_estatico 1x: quadros não vazios
+OK     casa_atenas/_estatico 1x: quadros não vazios
+OK     casa_atenas_fundacao/_estatico 2x: quadros não vazios
+OK     casa_atenas_obra/_estatico 2x: quadros não vazios
+OK     casa_atenas/_estatico 2x: quadros não vazios
+OK     arvore_oliveira/_estatico 1x: quadros não vazios
+OK     arvore_pinheiro/_estatico 1x: quadros não vazios
+OK     arbusto_frutas/_estatico 1x: quadros não vazios
+OK     arvore_oliveira/_estatico 2x: quadros não vazios
+OK     arvore_pinheiro/_estatico 2x: quadros não vazios
+OK     arbusto_frutas/_estatico 2x: quadros não vazios
+OK     centro_atenas_fundacao/_estatico 1x: quadros não vazios
+OK     centro_atenas_obra/_estatico 1x: quadros não vazios
+OK     centro_atenas/_estatico 1x: quadros não vazios
+OK     centro_atenas_fundacao/_estatico 2x: quadros não vazios
+OK     centro_atenas_obra/_estatico 2x: quadros não vazios
+OK     centro_atenas/_estatico 2x: quadros não vazios
+OK     tile_grama 1x: 4x4 tiles de 64x32 (+1 px de sangria)
+OK     tile_grama2 1x: 4x4 tiles de 64x32 (+1 px de sangria)
+OK     tile_terra 1x: 4x4 tiles de 64x32 (+1 px de sangria)
+OK     tile_areia 1x: 4x4 tiles de 64x32 (+1 px de sangria)
+OK     tile_agua 1x: 4x4 tiles de 64x32 (+1 px de sangria)
+OK     tile_floresta 1x: 4x4 tiles de 64x32 (+1 px de sangria)
+OK     tile_grama 2x: 4x4 tiles de 128x64 (+1 px de sangria)
+OK     tile_grama2 2x: 4x4 tiles de 128x64 (+1 px de sangria)
+OK     tile_terra 2x: 4x4 tiles de 128x64 (+1 px de sangria)
+OK     tile_areia 2x: 4x4 tiles de 128x64 (+1 px de sangria)
+OK     tile_agua 2x: 4x4 tiles de 128x64 (+1 px de sangria)
+OK     tile_floresta 2x: 4x4 tiles de 128x64 (+1 px de sangria)
+OK     cena 1×: 800x480
+OK     cena 2×: 1600x960
+OK     aldea_atenas: 96 quadros (esperado 96)
+OK     aldea_atenas: todos 160x160
+OK     aldea_atenas_ataque: 48 quadros (esperado 48)
+OK     aldea_atenas_ataque: todos 160x160
+OK     aldea_atenas_fruta: 64 quadros (esperado 64)
+OK     aldea_atenas_fruta: todos 160x160
+OK     aldea_atenas_lenha: 64 quadros (esperado 64)
+OK     aldea_atenas_lenha: todos 160x160
+OK     aldea_atenas_morte: 48 quadros (esperado 48)
+OK     aldea_atenas_morte: todos 160x160
+OK     aldea_atenas_obra: 64 quadros (esperado 64)
+OK     aldea_atenas_obra: todos 160x160
+OK     arbusto_frutas: 1 quadros (esperado 1)
+OK     arbusto_frutas: todos 256x256
+OK     arvore_oliveira: 1 quadros (esperado 1)
+OK     arvore_oliveira: todos 256x352
+OK     arvore_pinheiro: 1 quadros (esperado 1)
+OK     arvore_pinheiro: todos 256x416
+OK     casa_atenas: 1 quadros (esperado 1)
+OK     casa_atenas: todos 480x400
+OK     casa_atenas_fundacao: 1 quadros (esperado 1)
+OK     casa_atenas_fundacao: todos 480x400
+OK     casa_atenas_obra: 1 quadros (esperado 1)
+OK     casa_atenas_obra: todos 480x400
+OK     centro_atenas: 1 quadros (esperado 1)
+OK     centro_atenas: todos 1100x900
+OK     centro_atenas_fundacao: 1 quadros (esperado 1)
+OK     centro_atenas_fundacao: todos 1100x900
+OK     centro_atenas_obra: 1 quadros (esperado 1)
+OK     centro_atenas_obra: todos 1100x900
+OK     hoplita_atenas: 96 quadros (esperado 96)
+OK     hoplita_atenas: todos 224x224
+OK     hoplita_atenas_ataque: 48 quadros (esperado 48)
+OK     hoplita_atenas_ataque: todos 224x224
+OK     hoplita_atenas_morte: 48 quadros (esperado 48)
+OK     hoplita_atenas_morte: todos 224x224
+OK     aldeã 1×: 32 px de altura (alvo ~32)
+OK     atlas aldea_atenas 1x: 384 quadros
+OK     atlas aldea_atenas 2x: 384 quadros
+OK     atlas hoplita_atenas 1x: 192 quadros
+OK     atlas hoplita_atenas 2x: 192 quadros
+OK     atlas casa_atenas 1x: 3 quadros
+OK     atlas casa_atenas 2x: 3 quadros
+OK     atlas arvores 1x: 3 quadros
+OK     atlas arvores 2x: 3 quadros
+OK     atlas centro_atenas 1x: 3 quadros
+OK     atlas centro_atenas 2x: 3 quadros
+{
+ "quadros_renderizados": 591,
+ "tempo_render_s": 114.5,
+ "s_por_quadro_unidade": {
+  "aldea_atenas": 0.076,
+  "hoplita_atenas": 0.136,
+  "casa_atenas": 1.511
+ },
+ "atlas_bytes": {
+  "aldea_atenas_1x": 90538,
+  "aldea_atenas_2x": 250883,
+  "hoplita_atenas_1x": 66626,
+  "hoplita_atenas_2x": 191008,
+  "casa_atenas_1x": 9945,
+  "casa_atenas_2x": 33818,
+  "arvores_1x": 3477,
+  "arvores_2x": 9428,
+  "centro_atenas_1x": 21842,
+  "centro_atenas_2x": 77917
+ },
+ "aldea_altura_1x": 32,
+ "projecao_civ": {
+  "quadros": 3970,
+  "render_min": 23.1,
+  "atlas_mb_1x_2x": 5.52,
+  "premissas": "2 apoio (idle4+walk8+ataque6+6 coletas×8+morte6, 8 dir), 10 militares (idle4+walk8+ataque6+morte6, 8 dir), 22 prédios × 3 estados × 1 dir; render ×2,2 pela máscara; atlas 1×+2× paletizados"
+ }
+}

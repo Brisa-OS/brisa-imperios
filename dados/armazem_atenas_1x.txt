@@ -1,0 +1,8 @@
+arquivo armazem_atenas_1x.png
+mascara armazem_atenas_1x_m.png
+anim fundacao 1 1 0 52 37
+fr 0 0 104 63 0 0
+anim obra 1 1 0 52 49
+fr 0 64 104 87 0 0
+anim pronta 1 1 0 42 61
+fr 0 152 81 92 0 0

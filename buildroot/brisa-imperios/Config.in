@@ -1,0 +1,14 @@
+config BR2_PACKAGE_BRISA_IMPERIOS
+	bool "brisa-imperios"
+	depends on BR2_PACKAGE_XORG7
+	select BR2_PACKAGE_SDL2
+	select BR2_PACKAGE_SDL2_X11
+	select BR2_PACKAGE_SDL2_IMAGE
+	select BR2_PACKAGE_SDL2_TTF
+	select BR2_PACKAGE_SDL2_MIXER
+	help
+	  Brisa Impérios: estratégia em tempo real para o toque (Brisa OS), com IA em 3 níveis,
+	  salvamento, tutorial e névoa de guerra. Código GPL-3.0+; arte e sons do 0 A.D.
+	  (Wildfire Games, CC BY-SA 3.0); fonte Cinzel (OFL 1.1).
+
+	  https://github.com/Brisa-OS/brisa-imperios

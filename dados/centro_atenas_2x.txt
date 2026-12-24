@@ -1,0 +1,8 @@
+arquivo centro_atenas_2x.png
+mascara centro_atenas_2x_m.png
+anim fundacao 1 1 0 156 108
+fr 0 0 312 214 0 0
+anim obra 1 1 0 180 108
+fr 0 215 353 246 0 0
+anim pronta 1 1 0 180 165
+fr 0 462 353 303 0 0

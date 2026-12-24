@@ -1,0 +1,8 @@
+arquivo templo_roma_1x.png
+mascara templo_roma_1x_m.png
+anim fundacao 1 1 0 78 55
+fr 0 0 155 107 0 0
+anim obra 1 1 0 78 64
+fr 0 108 155 116 0 0
+anim pronta 1 1 0 68 96
+fr 0 225 135 129 0 0
