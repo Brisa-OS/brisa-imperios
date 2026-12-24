@@ -2,6 +2,8 @@
 
 # Brisa Empires (Brisa Impérios)
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Screenshot on the tablet"></p>
+
 Real-time strategy **made for touch**, for low-end tablets: gather wood, food, stone and gold, build your city,
 advance to Age II and conquer the rival empire. Part of [Brisa OS](https://github.com/Brisa-OS/brisa-os), but it runs on
 any Linux with SDL2.

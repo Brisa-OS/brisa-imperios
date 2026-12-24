@@ -2,6 +2,8 @@
 
 # Brisa Impérios
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Captura de tela no tablet"></p>
+
 Estratégia em tempo real **feita para o toque**, para tablets fracos: colete madeira, comida, pedra e ouro,
 construa a cidade, avance para a Era II e conquiste o império rival. Faz parte do [Brisa OS](https://github.com/Brisa-OS/brisa-os),
 mas roda em qualquer Linux com SDL2.
