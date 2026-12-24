@@ -2,7 +2,7 @@
 
 # Brisa Empires (Brisa Impérios)
 
-<p align="center"><img src="docs/tela.png" width="80%" alt="Screenshot on the tablet"></p>
+<p align="center"><img src="imagens/tela.png" width="80%" alt="Screenshot on the tablet"></p>
 
 Real-time strategy **made for touch**, for low-end tablets: gather wood, food, stone and gold, build your city,
 advance to Age II and conquer the rival empire. Part of [Brisa OS](https://github.com/Brisa-OS/brisa-os), but it runs on
@@ -20,8 +20,8 @@ any Linux with SDL2.
 
 Brisa OS was built and tested on **one specific device**. Other hardware needs adapting (the DTS, U-Boot, drivers
 and touch calibration are this tablet's), but the interface, the store and the apps do not depend on it: see
-[which tablets are most likely to work](https://github.com/Brisa-OS/brisa-os/blob/main/docs/en/compatibility.md) and
-[how to port it](https://github.com/Brisa-OS/brisa-os/blob/main/docs/en/porting.md).
+[which tablets are most likely to work](https://github.com/Brisa-OS/brisa-os/blob/main/GUIDE.en.md#compatibility) and
+[how to port it](https://github.com/Brisa-OS/brisa-os/blob/main/GUIDE.en.md#porting-to-another-tablet).
 
 | Item | Part |
 |---|---|
@@ -37,7 +37,7 @@ and touch calibration are this tablet's), but the interface, the store and the a
 | Buttons | Power, Volume −/+, Home (LRADC) |
 | Ports | micro-USB OTG (also used in FEL mode for flashing), microSD, DC charger, headphones |
 
-Details, board photos and the reverse-engineering diary (in Portuguese): [`docs/01-hardware.md`](https://github.com/Brisa-OS/brisa-os/blob/main/docs/01-hardware.md).
+More (compatibility, porting, NAND, writing apps): [Brisa OS guide](https://github.com/Brisa-OS/brisa-os/blob/main/GUIDE.en.md).
 
 ## Build
 
@@ -56,7 +56,7 @@ IMPERIOS_DADOS=../dados ../saida/pc/imperios --janela
   0 A.D. sound effects, **CC BY-SA 3.0** (derivative work, same license). Artists and source files: [`CREDITOS.md`](CREDITOS.md); art license, changes and our own drawings:
   [`dados/LICENCA-ARTE.md`](dados/LICENCA-ARTE.md). The store icon is also CC BY-SA 3.0.
 - Title font: **Cinzel** (Natanael Gama), SIL Open Font License 1.1.
-- The art pipeline (headless Blender + Pillow) lives in `arte/` ([`docs/linha-de-arte.md`](docs/linha-de-arte.md), in
+- The art pipeline (headless Blender + Pillow) lives in `arte/` ([`ARTE.md`](ARTE.md), in
   Portuguese). Raw 0 A.D. art is not part of this repository.
 
 ## Authors
